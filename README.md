@@ -35,7 +35,7 @@ Flipkart Minutes orders don't show an order number in the list: click one to ope
 
 ## Updating
 
-Download the new zip, unzip it over the old folder (same location), then click the reload ↻ button on ClaimKit in `chrome://extensions`. Your data is kept. Back it up first anyway: ClaimKit → Settings → Back up.
+Download the new zip, unzip it over the old folder (same location), then click the reload ↻ button on ClaimKit in `chrome://extensions`. Your data is kept. Back it up first anyway: ClaimKit → Settings → Download backup.
 
 ## Good to know
 
